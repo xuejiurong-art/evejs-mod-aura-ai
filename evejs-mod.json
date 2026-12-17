@@ -5,7 +5,7 @@
     "name": "Aiby"
   },
   "category": "工具",
-  "changelog": "增加AI对话清理命令  /ai clear",
+  "changelog": "链接: https://pan.baidu.com/s/1mFq3KYBeWkPku1XMrLI8IQ?pwd=15b6 提取码: 15b6\n做了单独奥拉的汉化，客户端独立补丁\n增加记忆功能，最多12轮对话。在多就会增加token的消耗",
   "conflicts": [],
   "delisted": false,
   "description": "把游戏内奥拉向导接入可自选的 AI 接口（OpenAI 兼容 / Gemini / DeepSeek / Ollama 本地），按角色独立配置人设与模型，失败自动降级回本地帮助。含 /ai 聊天命令与本地配置面板 127.0.0.1:26510。通过注入总线在内存中打补丁，不落盘改服务端源码；停用或卸载后重启即恢复原版。",
@@ -14,14 +14,17 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.2/aura-ai-1.0.2.zip"
+      "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.3/aura-ai-1.0.3.zip"
     }
   ],
   "evejsVersions": [
     "261130.x"
   ],
   "featured": false,
-  "highlights": [],
+  "highlights": [
+    "链接: https://pan.baidu.com/s/1mFq3KYBeWkPku1XMrLI8IQ?pwd=15b6 提取码: 15b6",
+    "做了单独奥拉的汉化，客户端独立补丁"
+  ],
   "history": [],
   "id": "aura-ai",
   "publishedAt": "2026-12-17",
@@ -30,13 +33,13 @@
   ],
   "repo": "https://github.com/xuejiurong-art/evejs-mod-aura-ai",
   "requiresRestart": true,
-  "sha256": "bbc27177a1c900c260cd678cc2e15d145e182f709cc57442926ac94dcd0def9a",
-  "sizeBytes": 34022,
+  "sha256": "d1f76c5b1d808fc10b6bf7302372dcaae8378ad9c3d42a4bbf49b866849f3e58",
+  "sizeBytes": 33033,
   "tags": [
     "奥拉",
     "AI",
     "对话",
     "聊天"
   ],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
