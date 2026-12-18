@@ -5,7 +5,7 @@
     "name": "Aiby"
   },
   "category": "工具",
-  "changelog": "增加了API接口，修正了因AI线路限制而莫名停掉的BUG。\n优化了各API接口",
+  "changelog": "1. 修复「此功能已关闭」：AI 明明正常回复，客户端却从第 2 句起弹红字\n   「抱歉，此功能已关闭」。根因是网关回包的状态标志写死，现已改为\n   AI 成功正常显示、失败才走本地兜底。\n\n2. 恢复活泼人设：奥拉重新会撒娇、接梗、用「～呀哒」语气词互动；\n   问 EVE 玩法（配装/技能/赚钱/任务路线）照给实用干货。\n\n3. 修复表情方框：游戏字库不含 emoji 字形，之前回复里的表情全显示成方框。\n   现已改为纯文字表达，并加输出过滤兜底，模型自己加表情也不会变框。",
   "conflicts": [],
   "delisted": false,
   "description": "把游戏内奥拉向导接入可自选的 AI 接口（OpenAI 兼容 / Gemini / DeepSeek / Ollama 本地），按角色独立配置人设与模型，失败自动降级回本地帮助。含 /ai 聊天命令与本地配置面板 127.0.0.1:26510。通过注入总线在内存中打补丁，不落盘改服务端源码；停用或卸载后重启即恢复原版。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.4/aura-ai-1.0.4.zip"
+      "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.6/aura-ai-1.0.6.zip"
     }
   ],
   "evejsVersions": [
@@ -27,19 +27,19 @@
   ],
   "history": [],
   "id": "aura-ai",
-  "publishedAt": "2026-12-17",
+  "publishedAt": "2026-12-18",
   "readme": [
     "把游戏内的「奥拉向导」从写死的本地回复，改造成可接多家 AI 接口、按角色独立配置的对话机器人。"
   ],
   "repo": "https://github.com/xuejiurong-art/evejs-mod-aura-ai",
   "requiresRestart": true,
-  "sha256": "f5372a17c5d02e5a1d3ec8485df81cad53b90a14dac2ff4b08dcb03c7b072142",
-  "sizeBytes": 37415,
+  "sha256": "e85884c4f543ebcf8a641dac932ce710c020dcf4035eb19c3ab1ef2d5b74454a",
+  "sizeBytes": 41703,
   "tags": [
     "奥拉",
     "AI",
     "对话",
     "聊天"
   ],
-  "version": "1.0.4"
+  "version": "1.0.6"
 }
